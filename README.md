@@ -1,4 +1,10 @@
 # 3scale toolbox
+> [!WARNING]
+> **This product is deprecated and unsupported.**
+> It was deprecated on November 14th, 2024, and has been unsupported since November 5th, 2026.
+> This repository is archived and is no longer maintained. No further updates, bug fixes, or security patches will be provided.
+
+
 [![CircleCI](https://circleci.com/gh/3scale/3scale_toolbox.svg?style=svg)](https://circleci.com/gh/3scale/3scale_toolbox)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](http://www.apache.org/licenses/LICENSE-2.0)
 [![GitHub release](https://img.shields.io/github/v/release/3scale/3scale_toolbox.svg)](https://github.com/3scale/3scale_toolbox/releases/latest)
